@@ -19,14 +19,6 @@ A runnable educational route-planning application built with Python, NetworkX, F
 - Node.js 18 or newer (npm included)
 - Internet connection for package installation and OpenStreetMap map tiles
 
-## Run in VS Code
-1. Extract the ZIP.
-2. Open the extracted `intelligent-route-planner` folder in VS Code.
-3. Double-click `run_project.bat`.
-4. Wait for package installation to finish in both terminal windows.
-5. Open frontend: http://localhost:5173
-6. API documentation: http://127.0.0.1:8000/docs
-
 ## Run tests
 Double-click `run_tests.bat`, or run:
 ```powershell
